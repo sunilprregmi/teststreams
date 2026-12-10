@@ -1,0 +1,305 @@
+#EXTM3U x-tvg-url="noepg"
+# Free to test from sunilprasad.com.np
+
+# STRICT WARNING: These are free streams.
+# Anyone authorized to use.
+# Free to share and use as test subject.
+# Used safe to play words.
+
+#EXTINF:-1 tvg-id="bd-pine-digest.demo" tvg-name="bd-pine-digest" tvg-chno="104" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-pine-digest" tvg-country="BD" tvg-lang="en" group-title="News",Pine Digest
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 8.1.0; atv_g12 Build/OPM1.171019.026)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_2MB.mp4
+
+#EXTINF:-1 tvg-id="bd-dune-headlines.demo" tvg-name="bd-dune-headlines" tvg-chno="109" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-dune-headlines" tvg-country="BD" tvg-lang="en" group-title="News",Dune Headlines
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; stb_h3 Build/RP1A.200720.011)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_30MB.mp4
+
+#EXTINF:-1 tvg-id="bd-umber-pulse.demo" tvg-name="bd-umber-pulse" tvg-chno="124" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-umber-pulse" tvg-country="BD" tvg-lang="en" group-title="News",Umber Pulse
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; iptv_s905 Build/QP1A.190711.020)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_10MB.mp4
+
+#EXTINF:-1 tvg-id="bd-sierra-dispatch.demo" tvg-name="bd-sierra-dispatch" tvg-chno="142" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-sierra-dispatch" tvg-country="BD" tvg-lang="en" group-title="News",Sierra Dispatch
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 7.1.2; atv_g12 Build/N2G47H)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_2MB.mp4
+
+#EXTINF:-1 tvg-id="bd-umber-desk.demo" tvg-name="bd-umber-desk" tvg-chno="146" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-umber-desk" tvg-country="BD" tvg-lang="en" group-title="News",Umber Desk
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; box_q9 Build/QP1A.190711.020)
+https://test-streams.mux.dev/x36xhzz/url_6/193039199_mp4_h264_aac_hq_7.m3u8
+
+#EXTINF:-1 tvg-id="bd-willow-watch.demo" tvg-name="bd-willow-watch" tvg-chno="149" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-willow-watch" tvg-country="BD" tvg-lang="en" group-title="News",Willow Watch
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; atv_g12 Build/SP1A.210812.016)
+https://test-streams.mux.dev/pts_shift/master.m3u8
+
+#EXTINF:-1 tvg-id="bd-delta-wire.demo" tvg-name="bd-delta-wire" tvg-chno="159" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-delta-wire" tvg-country="BD" tvg-lang="en" group-title="News",Delta Wire
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; stb_h3 Build/QP1A.190711.020)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4
+
+#EXTINF:-1 tvg-id="bd-nimbus-brief.demo" tvg-name="bd-nimbus-brief" tvg-chno="169" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-nimbus-brief" tvg-country="BD" tvg-lang="en" group-title="News",Nimbus Brief
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 8.1.0; box_q9 Build/OPM1.171019.026)
+https://test-streams.mux.dev/x36xhzz/url_6/193039199_mp4_h264_aac_hq_7.m3u8
+
+#EXTINF:-1 tvg-id="bd-crest-brief.demo" tvg-name="bd-crest-brief" tvg-chno="186" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-crest-brief" tvg-country="BD" tvg-lang="en" group-title="News",Crest Brief
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; atv_g12 Build/TP1A.220624.014)
+https://test-streams.mux.dev/bbbAES/playlists/sample_aes/index.m3u8
+
+#EXTINF:-1 tvg-id="bd-cedar-dispatch.demo" tvg-name="bd-cedar-dispatch" tvg-chno="195" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-cedar-dispatch" tvg-country="BD" tvg-lang="en" group-title="News",Cedar Dispatch
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 7.1.2; atv_g12 Build/N2G47H)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_10MB.mp4
+
+#EXTINF:-1 tvg-id="bd-harbor-pixel-league.demo" tvg-name="bd-harbor-pixel-league" tvg-chno="209" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-harbor-pixel-league" tvg-country="BD" tvg-lang="en" group-title="Esport",Harbor Pixel League
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; stb_h3 Build/QP1A.190711.020)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_5MB.mp4
+
+#EXTINF:-1 tvg-id="bd-birch-boss-rush.demo" tvg-name="bd-birch-boss-rush" tvg-chno="212" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-birch-boss-rush" tvg-country="BD" tvg-lang="en" group-title="Esport",Birch Boss Rush
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; iptv_s905 Build/SP1A.210812.016)
+https://test-streams.mux.dev/dai-discontinuity-deltatre/manifest.m3u8
+
+#EXTINF:-1 tvg-id="bd-maple-speedrun.demo" tvg-name="bd-maple-speedrun" tvg-chno="233" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-maple-speedrun" tvg-country="BD" tvg-lang="en" group-title="Esport",Maple Speedrun
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; iptv_s905 Build/SP1A.210812.016)
+https://test-streams.mux.dev/x36xhzz/url_6/193039199_mp4_h264_aac_hq_7.m3u8
+
+#EXTINF:-1 tvg-id="bd-lotus-speedrun.demo" tvg-name="bd-lotus-speedrun" tvg-chno="237" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-lotus-speedrun" tvg-country="BD" tvg-lang="en" group-title="Esport",Lotus Speedrun
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; p291_iptv Build/QP1A.190711.020)
+https://test-streams.mux.dev/test_001/stream.m3u8
+
+#EXTINF:-1 tvg-id="bd-lotus-respawn.demo" tvg-name="bd-lotus-respawn" tvg-chno="249" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-lotus-respawn" tvg-country="BD" tvg-lang="en" group-title="Esport",Lotus Respawn
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; box_q9 Build/TP1A.220624.014)
+https://test-streams.mux.dev/x36xhzz/url_6/193039199_mp4_h264_aac_hq_7.m3u8
+
+#EXTINF:-1 tvg-id="bd-iris-frag-house.demo" tvg-name="bd-iris-frag-house" tvg-chno="250" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-iris-frag-house" tvg-country="BD" tvg-lang="en" group-title="Esport",Iris Frag House
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 7.1.2; box_q9 Build/N2G47H)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_10MB.mp4
+
+#EXTINF:-1 tvg-id="bd-raven-boss-rush.demo" tvg-name="bd-raven-boss-rush" tvg-chno="266" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-raven-boss-rush" tvg-country="BD" tvg-lang="en" group-title="Esport",Raven Boss Rush
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 9; p291_iptv Build/PPR1.180610.011)
+https://test-streams.mux.dev/x36xhzz/url_6/193039199_mp4_h264_aac_hq_7.m3u8
+
+#EXTINF:-1 tvg-id="bd-sierra-frag-house.demo" tvg-name="bd-sierra-frag-house" tvg-chno="269" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-sierra-frag-house" tvg-country="BD" tvg-lang="en" group-title="Esport",Sierra Frag House
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; p291_iptv Build/TP1A.220624.014)
+https://test-streams.mux.dev/x36xhzz/url_6/193039199_mp4_h264_aac_hq_7.m3u8
+
+#EXTINF:-1 tvg-id="bd-glacier-speedrun.demo" tvg-name="bd-glacier-speedrun" tvg-chno="283" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-glacier-speedrun" tvg-country="BD" tvg-lang="en" group-title="Esport",Glacier Speedrun
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; atv_g12 Build/TP1A.220624.014)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_5MB.mp4
+
+#EXTINF:-1 tvg-id="bd-cobalt-boss-rush.demo" tvg-name="bd-cobalt-boss-rush" tvg-chno="284" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-cobalt-boss-rush" tvg-country="BD" tvg-lang="en" group-title="Esport",Cobalt Boss Rush
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; stb_h3 Build/RP1A.200720.011)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_2MB.mp4
+
+#EXTINF:-1 tvg-id="bd-velvet-fast-break.demo" tvg-name="bd-velvet-fast-break" tvg-chno="308" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-velvet-fast-break" tvg-country="BD" tvg-lang="en" group-title="Sports",Velvet Fast Break
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 9; iptv_s905 Build/PPR1.180610.011)
+https://test-streams.mux.dev/bbbAES/playlists/sample_aes/index.m3u8
+
+#EXTINF:-1 tvg-id="bd-harbor-final-whistle.demo" tvg-name="bd-harbor-final-whistle" tvg-chno="316" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-harbor-final-whistle" tvg-country="BD" tvg-lang="en" group-title="Sports",Harbor Final Whistle
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 7.1.2; atv_g12 Build/N2G47H)
+https://test-streams.mux.dev/pts_shift/master.m3u8
+
+#EXTINF:-1 tvg-id="bd-yonder-scoreboard.demo" tvg-name="bd-yonder-scoreboard" tvg-chno="319" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-yonder-scoreboard" tvg-country="BD" tvg-lang="en" group-title="Sports",Yonder Scoreboard
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; tvbox_a1 Build/SP1A.210812.016)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_5MB.mp4
+
+#EXTINF:-1 tvg-id="bd-amber-sprint.demo" tvg-name="bd-amber-sprint" tvg-chno="335" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-amber-sprint" tvg-country="BD" tvg-lang="en" group-title="Sports",Amber Sprint
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 7.1.2; atv_g12 Build/N2G47H)
+https://test-streams.mux.dev/x36xhzz/url_6/193039199_mp4_h264_aac_hq_7.m3u8
+
+#EXTINF:-1 tvg-id="bd-falcon-fast-break.demo" tvg-name="bd-falcon-fast-break" tvg-chno="336" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-falcon-fast-break" tvg-country="BD" tvg-lang="en" group-title="Sports",Falcon Fast Break
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; hub_t6 Build/QP1A.190711.020)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_10MB.mp4
+
+#EXTINF:-1 tvg-id="bd-horizon-scoreboard.demo" tvg-name="bd-horizon-scoreboard" tvg-chno="357" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-horizon-scoreboard" tvg-country="BD" tvg-lang="en" group-title="Sports",Horizon Scoreboard
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; p212_iptv Build/RP1A.200720.011)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1 tvg-id="bd-tidal-fieldhouse.demo" tvg-name="bd-tidal-fieldhouse" tvg-chno="359" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-tidal-fieldhouse" tvg-country="BD" tvg-lang="en" group-title="Sports",Tidal Fieldhouse
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 7.1.2; tvbox_a1 Build/N2G47H)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4
+
+#EXTINF:-1 tvg-id="bd-willow-goal-line.demo" tvg-name="bd-willow-goal-line" tvg-chno="365" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-willow-goal-line" tvg-country="BD" tvg-lang="en" group-title="Sports",Willow Goal Line
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; dongle_k2 Build/SP1A.210812.016)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_5MB.mp4
+
+#EXTINF:-1 tvg-id="bd-kite-sprint.demo" tvg-name="bd-kite-sprint" tvg-chno="371" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-kite-sprint" tvg-country="BD" tvg-lang="en" group-title="Sports",Kite Sprint
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; stb_h3 Build/TP1A.220624.014)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_30MB.mp4
+
+#EXTINF:-1 tvg-id="bd-crest-final-whistle.demo" tvg-name="bd-crest-final-whistle" tvg-chno="391" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-crest-final-whistle" tvg-country="BD" tvg-lang="en" group-title="Sports",Crest Final Whistle
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; dongle_k2 Build/QP1A.190711.020)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_2MB.mp4
+
+#EXTINF:-1 tvg-id="bd-aspen-wetlands.demo" tvg-name="bd-aspen-wetlands" tvg-chno="404" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-aspen-wetlands" tvg-country="BD" tvg-lang="en" group-title="Nature",Aspen Wetlands
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; box_q9 Build/TP1A.220624.014)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1 tvg-id="bd-harbor-rivers.demo" tvg-name="bd-harbor-rivers" tvg-chno="410" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-harbor-rivers" tvg-country="BD" tvg-lang="en" group-title="Nature",Harbor Rivers
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 8.1.0; box_q9 Build/OPM1.171019.026)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4
+
+#EXTINF:-1 tvg-id="bd-drift-tundra.demo" tvg-name="bd-drift-tundra" tvg-chno="414" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-drift-tundra" tvg-country="BD" tvg-lang="en" group-title="Nature",Drift Tundra
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; tvbox_a1 Build/RP1A.200720.011)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_10MB.mp4
+
+#EXTINF:-1 tvg-id="bd-ember-planet.demo" tvg-name="bd-ember-planet" tvg-chno="415" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-ember-planet" tvg-country="BD" tvg-lang="en" group-title="Nature",Ember Planet
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 9; atv_g12 Build/PPR1.180610.011)
+https://test-streams.mux.dev/pts_shift/master.m3u8
+
+#EXTINF:-1 tvg-id="bd-coral-skies.demo" tvg-name="bd-coral-skies" tvg-chno="419" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-coral-skies" tvg-country="BD" tvg-lang="en" group-title="Nature",Coral Skies
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; p291_iptv Build/RP1A.200720.011)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_30MB.mp4
+
+#EXTINF:-1 tvg-id="bd-willow-reef.demo" tvg-name="bd-willow-reef" tvg-chno="421" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-willow-reef" tvg-country="BD" tvg-lang="en" group-title="Nature",Willow Reef
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 7.1.2; p212_iptv Build/N2G47H)
+https://test-streams.mux.dev/test_001/stream.m3u8
+
+#EXTINF:-1 tvg-id="bd-prairie-meadows.demo" tvg-name="bd-prairie-meadows" tvg-chno="423" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-prairie-meadows" tvg-country="BD" tvg-lang="en" group-title="Nature",Prairie Meadows
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; p212_iptv Build/RP1A.200720.011)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4
+
+#EXTINF:-1 tvg-id="bd-birch-meadows.demo" tvg-name="bd-birch-meadows" tvg-chno="425" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-birch-meadows" tvg-country="BD" tvg-lang="en" group-title="Nature",Birch Meadows
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; atv_g12 Build/TP1A.220624.014)
+https://test-streams.mux.dev/issue666/playlists/cisq0gim60007xzvi505emlxx.m3u8
+
+#EXTINF:-1 tvg-id="bd-echo-wild.demo" tvg-name="bd-echo-wild" tvg-chno="448" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-echo-wild" tvg-country="BD" tvg-lang="en" group-title="Nature",Echo Wild
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 8.1.0; p291_iptv Build/OPM1.171019.026)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_30MB.mp4
+
+#EXTINF:-1 tvg-id="bd-echo-skies.demo" tvg-name="bd-echo-skies" tvg-chno="483" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-echo-skies" tvg-country="BD" tvg-lang="en" group-title="Nature",Echo Skies
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 7.1.2; iptv_s905 Build/N2G47H)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1 tvg-id="bd-onyx-kitchen.demo" tvg-name="bd-onyx-kitchen" tvg-chno="503" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-onyx-kitchen" tvg-country="BD" tvg-lang="en" group-title="Food",Onyx Kitchen
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; p212_iptv Build/TP1A.220624.014)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_2MB.mp4
+
+#EXTINF:-1 tvg-id="bd-kite-bakery.demo" tvg-name="bd-kite-bakery" tvg-chno="504" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-kite-bakery" tvg-country="BD" tvg-lang="en" group-title="Food",Kite Bakery
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; stick_m4 Build/TP1A.220624.014)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_10MB.mp4
+
+#EXTINF:-1 tvg-id="bd-pine-pantry.demo" tvg-name="bd-pine-pantry" tvg-chno="508" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-pine-pantry" tvg-country="BD" tvg-lang="en" group-title="Food",Pine Pantry
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; p212_iptv Build/SP1A.210812.016)
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+
+#EXTINF:-1 tvg-id="bd-amber-harvest.demo" tvg-name="bd-amber-harvest" tvg-chno="531" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-amber-harvest" tvg-country="BD" tvg-lang="en" group-title="Food",Amber Harvest
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 9; tvbox_a1 Build/PPR1.180610.011)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1 tvg-id="bd-coral-bakery.demo" tvg-name="bd-coral-bakery" tvg-chno="541" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-coral-bakery" tvg-country="BD" tvg-lang="en" group-title="Food",Coral Bakery
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; atv_g12 Build/TP1A.220624.014)
+https://test-streams.mux.dev/x36xhzz/url_6/193039199_mp4_h264_aac_hq_7.m3u8
+
+#EXTINF:-1 tvg-id="bd-kite-harvest.demo" tvg-name="bd-kite-harvest" tvg-chno="550" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-kite-harvest" tvg-country="BD" tvg-lang="en" group-title="Food",Kite Harvest
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 7.1.2; p291_iptv Build/N2G47H)
+https://test-streams.mux.dev/pts_shift/master.m3u8
+
+#EXTINF:-1 tvg-id="bd-zinc-table.demo" tvg-name="bd-zinc-table" tvg-chno="552" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-zinc-table" tvg-country="BD" tvg-lang="en" group-title="Food",Zinc Table
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 7.1.2; atv_g12 Build/N2G47H)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_30MB.mp4
+
+#EXTINF:-1 tvg-id="bd-pine-bites.demo" tvg-name="bd-pine-bites" tvg-chno="565" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-pine-bites" tvg-country="BD" tvg-lang="en" group-title="Food",Pine Bites
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; dongle_k2 Build/SP1A.210812.016)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_30MB.mp4
+
+#EXTINF:-1 tvg-id="bd-opal-grill.demo" tvg-name="bd-opal-grill" tvg-chno="581" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-opal-grill" tvg-country="BD" tvg-lang="en" group-title="Food",Opal Grill
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; p212_iptv Build/QP1A.190711.020)
+https://test-streams.mux.dev/bbbAES/playlists/sample_aes/index.m3u8
+
+#EXTINF:-1 tvg-id="bd-opal-harvest.demo" tvg-name="bd-opal-harvest" tvg-chno="588" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-opal-harvest" tvg-country="BD" tvg-lang="en" group-title="Food",Opal Harvest
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; hub_t6 Build/SP1A.210812.016)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4
+
+#EXTINF:-1 tvg-id="bd-wren-comic.demo" tvg-name="bd-wren-comic" tvg-chno="609" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-wren-comic" tvg-country="BD" tvg-lang="en" group-title="Animation",Wren Comic
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 8.1.0; p291_iptv Build/OPM1.171019.026)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_20MB.mp4
+
+#EXTINF:-1 tvg-id="bd-onyx-doodle.demo" tvg-name="bd-onyx-doodle" tvg-chno="620" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-onyx-doodle" tvg-country="BD" tvg-lang="en" group-title="Animation",Onyx Doodle
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; stb_h3 Build/RP1A.200720.011)
+https://test-streams.mux.dev/bbbAES/playlists/sample_aes/index.m3u8
+
+#EXTINF:-1 tvg-id="bd-cedar-doodle.demo" tvg-name="bd-cedar-doodle" tvg-chno="625" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-cedar-doodle" tvg-country="BD" tvg-lang="en" group-title="Animation",Cedar Doodle
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; p212_iptv Build/RP1A.200720.011)
+https://test-streams.mux.dev/test_001/stream.m3u8
+
+#EXTINF:-1 tvg-id="bd-echo-animated.demo" tvg-name="bd-echo-animated" tvg-chno="632" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-echo-animated" tvg-country="BD" tvg-lang="en" group-title="Animation",Echo Animated
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; p291_iptv Build/SP1A.210812.016)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_10MB.mp4
+
+#EXTINF:-1 tvg-id="bd-pine-kids-club.demo" tvg-name="bd-pine-kids-club" tvg-chno="638" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-pine-kids-club" tvg-country="BD" tvg-lang="en" group-title="Animation",Pine Kids Club
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 9; p291_iptv Build/PPR1.180610.011)
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+
+#EXTINF:-1 tvg-id="bd-meadow-studio.demo" tvg-name="bd-meadow-studio" tvg-chno="640" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-meadow-studio" tvg-country="BD" tvg-lang="en" group-title="Animation",Meadow Studio
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 7.1.2; tvbox_a1 Build/N2G47H)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_10MB.mp4
+
+#EXTINF:-1 tvg-id="bd-nova-sketch.demo" tvg-name="bd-nova-sketch" tvg-chno="662" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-nova-sketch" tvg-country="BD" tvg-lang="en" group-title="Animation",Nova Sketch
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 8.1.0; atv_g12 Build/OPM1.171019.026)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4
+
+#EXTINF:-1 tvg-id="bd-yonder-funhouse.demo" tvg-name="bd-yonder-funhouse" tvg-chno="681" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-yonder-funhouse" tvg-country="BD" tvg-lang="en" group-title="Animation",Yonder Funhouse
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 9; box_q9 Build/PPR1.180610.011)
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_2MB.mp4
+
+#EXTINF:-1 tvg-id="bd-delta-doodle.demo" tvg-name="bd-delta-doodle" tvg-chno="692" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-delta-doodle" tvg-country="BD" tvg-lang="en" group-title="Animation",Delta Doodle
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; p291_iptv Build/SP1A.210812.016)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1 tvg-id="bd-iris-playhouse.demo" tvg-name="bd-iris-playhouse" tvg-chno="693" tvg-logo="https://api.dicebear.com/11.x/shapes/png?seed=bd-iris-playhouse" tvg-country="BD" tvg-lang="en" group-title="Animation",Iris Playhouse
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 9; p212_iptv Build/PPR1.180610.011)
+https://test-streams.mux.dev/tos_ismc/main.m3u8
